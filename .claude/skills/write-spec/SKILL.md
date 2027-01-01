@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 Write the spec for `docs/specs/$ARGUMENTS`. Write no production code in this skill.
 
-1. Read `story.md` in that folder, the accepted ADRs, the glossary, and the closest existing feature in the code. Name that feature in the spec as the pattern to follow.
+1. Read `story.md` in that folder, the epic it links, the accepted ADRs, the glossary, and the closest existing feature in the code. Name that feature in the spec as the pattern to follow.
 2. Write `spec.md` from [spec.template.md](spec.template.md), but only the summary, the business rules and `Open questions`.
 3. If a question would change the data model, the API or the scope, stop here. Show the questions with your recommended answer for each and wait. If nobody can answer, leave them in the file and end.
 4. With the answers in the file, complete the remaining sections. Use the `draw-diagram` skill where a diagram shows something the text doesn't.

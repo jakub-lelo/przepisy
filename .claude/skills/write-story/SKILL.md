@@ -15,6 +15,12 @@ Write a user story from: $ARGUMENTS
 
 A criterion names a concrete situation and a result that a test can check. "Works correctly" and "is fast" are not criteria. Include at least one criterion for a refused or failed case.
 
-If the request holds two things that could ship separately, propose two stories.
+Scope decides where a story ends, not the number of criteria. One story gives one person one capability they can use and check on its own, for example "find a recipe" or "copy a shopping list". Don't split by technical layer such as database, API and screen, and don't split one capability only because it has many criteria.
+
+If the request holds several capabilities, propose an epic and wait for a yes:
+
+- `docs/specs/<NNN-slug>/epic.md` from [epic.template.md](epic.template.md): the goal, the rules every story shares and the order of the stories.
+- One folder per story with its own `story.md`. Write only the next story in detail. The others stay one line in the epic until it is their turn.
+- Criterion numbers run through the whole epic, so `AC-12` exists once and a test name stays unambiguous.
 
 Use the language of the request for the story. Keep glossary terms unchanged.

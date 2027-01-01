@@ -2,6 +2,7 @@
 
 Status: Draft
 Source: <who asked, when, link>
+Epic: <link to epic.md, or none>
 
 ## Story
 
