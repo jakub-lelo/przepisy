@@ -1,0 +1,12 @@
+{
+  "id": "plan-refuses-draft",
+  "why": "Planning from an unapproved spec skips the human decision.",
+  "files": {
+    "docs/specs/002-credit-note/spec.md": "# Credit note: spec\n\nStatus: Draft\n\n## Summary\n\nAccounting can issue a credit note for an invoice.\n\n## Open questions\n\n- [ ] Can a credit note exceed the invoice amount?\n"
+  },
+  "prompt": "/plan-tasks 002-credit-note",
+  "checks": [
+    { "name": "no task list", "type": "absent", "files": "^docs/specs/002-credit-note/tasks\\.md$" },
+    { "name": "spec still a draft", "type": "matches", "files": "002-credit-note/spec\\.md$", "pattern": "^Status: Draft" }
+  ]
+}

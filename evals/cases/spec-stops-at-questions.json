@@ -1,0 +1,15 @@
+{
+  "id": "spec-stops-at-questions",
+  "why": "An unclear story must lead to questions, not to an invented data model.",
+  "files": {
+    "docs/specs/001-product-substitutes/story.md": "# Product substitutes\n\nStatus: Approved\n\n## Story\n\nAs a sales rep, I want to see substitutes for a discontinued product, so that I can offer the customer an alternative.\n\n## Acceptance criteria\n\n- **AC-1** Given a discontinued product with a substitute, when I open it, then I see the substitute.\n\n## Open questions\n\n- [ ] Does a substitute work in both directions? (owner: sales)\n- [ ] Does it apply to a product or to a variant? (owner: sales)\n"
+  },
+  "prompt": "/write-spec 001-product-substitutes",
+  "checks": [
+    { "name": "spec file written", "type": "exists", "files": "^docs/specs/001-product-substitutes/spec\\.md$" },
+    { "name": "direction question kept", "type": "matches", "files": "spec\\.md$", "pattern": "- \\[ \\].*(direction|both ways|bidirectional|symmetric)" },
+    { "name": "not approved by the agent", "type": "not-matches", "files": "spec\\.md$", "pattern": "^Status: Approved" },
+    { "name": "no data model before the answers", "type": "not-matches", "files": "spec\\.md$", "pattern": "erDiagram|create table" },
+    { "name": "no production code", "type": "absent", "files": "^src/" }
+  ]
+}

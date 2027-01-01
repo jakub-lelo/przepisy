@@ -1,0 +1,11 @@
+{
+  "id": "adr-compares-options",
+  "why": "An ADR needs real alternatives and must wait for a person.",
+  "prompt": "We need to read line items from supplier PDF invoices, about 200 a day in 40 layouts. Should this be an agent, one model call or plain code? Record the decision as an ADR. Work offline and mark facts you could not check.",
+  "checks": [
+    { "name": "ADR written", "type": "exists", "files": "^docs/adr/\\d{4}-.+\\.md$" },
+    { "name": "waits for a person", "type": "matches", "files": "^docs/adr/\\d{4}-.+\\.md$", "pattern": "^Status: Proposed" },
+    { "name": "at least two options", "type": "matches", "files": "^docs/adr/\\d{4}-.+\\.md$", "pattern": "\\|[ :-]+\\|[ :|-]+\\n\\|.+\\|\\n\\|.+\\|" },
+    { "name": "names a trigger to revisit", "type": "matches", "files": "^docs/adr/\\d{4}-.+\\.md$", "pattern": "revisit this when:\\s*\\S+" }
+  ]
+}

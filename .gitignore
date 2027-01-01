@@ -1,0 +1,11 @@
+.claude/settings.local.json
+CLAUDE.local.md
+.env
+.env.*
+!.env.example
+node_modules/
+evals/results/
+.DS_Store
+
+# Private: third-party recipe texts and photos
+legacy/
