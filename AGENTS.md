@@ -30,4 +30,7 @@
 
 - We replace a single-file HTML app with Next.js and PostgreSQL. `legacy/Moje przepisy.html` is the old app, `legacy/Moje przepisy.md` is its current content.
 - `legacy/` is private and ignored by Git, because it holds recipe texts and photos from other websites. Never copy its recipe texts into docs, tests, seeds or commits. Use invented examples there.
-- Questions and reports to the user are in Polish. Code and docs are in English.
+- Chat with the user in Polish. Everything in the repo is in English: code, tests, docs, stories, specs, ADRs, commits and tickets.
+- The interface exists in English and Polish. English is the source language, and docs and tests quote the English text. Polish lives only in the translation catalogs. Never hardcode interface text in a component.
+- What the user types (recipes, ingredients, steps, tags, own categories) is data and is never translated.
+- `legacy-rules.md` quotes the old app's Polish texts as they were.

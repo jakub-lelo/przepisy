@@ -1,30 +1,28 @@
 # <Title>
 
 Status: Draft
-Source: <who asked, when, link>
-Epic: <link to epic.md, or none>
+Epic: <link to epic.md; for a story without an epic, write who asked and when>
 
 ## Story
 
 As a <role>, I want <capability>, so that <benefit>.
-
-## Today
-
-<How it works now, and what that costs: time, errors, lost orders. Write "unknown" if nobody has measured it.>
 
 ## Acceptance criteria
 
 - **AC-1** Given <state>, when <action>, then <observable result>.
 - **AC-2** Given <state>, when <invalid action>, then <refusal the user sees>.
 
-## Out of scope
+<!-- Add a section below only if it says something new. Delete the rest, this comment included.
 
-- <What a reader might expect here but won't get>
+## Today
+What hurts now, in one to three lines. Skip it if the epic says it.
+
+## Out of scope
+Only what a reader would otherwise expect in this story. Nothing that a criterion or the epic already says.
 
 ## How we will know it helped
-
-<One number, where it comes from, and its value today>
+Only for a story without an epic: one number, its source, its value today and the target.
 
 ## Open questions
-
 - [ ] <Question> (owner: <name>)
+-->

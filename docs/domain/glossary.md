@@ -4,3 +4,12 @@ Terms only, no behaviour. If a concept is missing here, propose a term and ask b
 
 | Term in code | Polish | Meaning in one sentence | Not to be confused with |
 |---|---|---|---|
+| `Recipe` | przepis | A dish the owner keeps, with a name, ingredients, steps, an optional link and tags, placed in exactly one category. | |
+| `Category` | kategoria | A named group of recipes, such as "Soups", kept in the owner's order. | Tag; the start category Other (Polish "Inne") is not the tag "inne". |
+| `Tag` | tag | A label for where a recipe comes from, shown as "Source:"; for example "Ania" is the source Ania Gotuje, not a person. | Category; the tag "inne" is not the start category Other (Polish "Inne"). |
+| `Ingredient` | składnik | One line of a recipe's ingredient list, free text without a separate quantity or unit. | Step |
+| `Step` | krok | One line of a recipe's preparation instructions. | Ingredient |
+| `Link` | link | The `http` or `https` address of the page a recipe comes from. | Tag, which names the source but has no address. |
+| `StartCategory` | kategoria startowa | One of the 7 categories the app creates on first start, each with an English and a Polish name. | A category the user adds, whose name is not translated. |
+| `DefaultTag` | tag domyślny | One of the 4 tags that exist from the start: "Kociołek", "Ania", "Lidl" and "inne". | A tag the user adds. |
+| `Language` | język | The language of the interface, English or Polish. | The browser language, which only sets the first choice; what the user typed has no language. |
