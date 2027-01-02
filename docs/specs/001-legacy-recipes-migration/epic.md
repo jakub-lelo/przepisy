@@ -29,7 +29,7 @@ Story 005 comes before 003, 004 and 006 because without it the database has no r
 |---|---|---|---|---|
 | 1 | [Browse recipes](../002-browse-recipes/story.md) | Browses categories and recipes with ingredients, steps, link and tags | AC-1, AC-2, AC-6 to AC-8, AC-30 | Approved |
 | 2 | [Choose the language](../007-choose-language/story.md) | Uses the app in Polish or English | AC-46, AC-47 | Draft |
-| 3 | [Add and edit a recipe](../005-edit-recipe/story.md) | Adds, edits and deletes recipes, ingredients and steps | AC-9 to AC-13, AC-31 to AC-38, AC-41 | Draft |
+| 3 | [Add and edit a recipe](../005-edit-recipe/story.md) | Adds, edits and deletes recipes, ingredients and steps | AC-9 to AC-13, AC-31 to AC-38, AC-41, AC-50 | Draft |
 | 4 | [Shopping list](../003-shopping-list/story.md) | Unchecks the ingredients they have and copies the rest to the clipboard | AC-14 to AC-19 | Draft |
 | 5 | [Find a recipe](../004-find-recipe/story.md) | Finds a recipe by search and by category and tag filters | AC-3 to AC-5, AC-20 to AC-25, AC-27 | Draft |
 | 6 | [Organize recipes](../006-organize-recipes/story.md) | Tags recipes, adds categories and moves recipes into them | AC-26, AC-28, AC-29, AC-42 to AC-44 | Draft |
