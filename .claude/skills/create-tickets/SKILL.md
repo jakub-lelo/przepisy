@@ -20,9 +20,11 @@ The body links the story instead of copying it, so there is only one place to ch
 
 ```markdown
 Story: `docs/specs/<NNN-slug>/story.md`
-Depends on: #<number>, or nothing
+Depends on: #<number>
 
 - [ ] <result that can be checked>
 ```
+
+Leave out the `Depends on` line if nothing has to come first, and the `Story` line if there is no story.
 
 Never close, delete or move tickets in this skill.
