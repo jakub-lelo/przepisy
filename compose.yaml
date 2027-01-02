@@ -1,0 +1,20 @@
+# Local development database. Port 5433 on the host, because 5432 is taken by another project.
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: przepisy
+      POSTGRES_PASSWORD: przepisy
+      POSTGRES_DB: przepisy
+    ports:
+      - "5433:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U przepisy -d przepisy"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  db-data:

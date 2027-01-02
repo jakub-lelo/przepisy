@@ -5,6 +5,7 @@
 - Unit tests: `npm test`, one file: `npm test -- <path>`
 - E2E: `npm run test:e2e`, one file: `npm run test:e2e -- <path>`
 - Hook tests: `node --test "tests/*.test.mjs"`
+- Local database: `docker compose up -d` (PostgreSQL on port 5433), then `npm run db:migrate`
 
 # Where things live
 
