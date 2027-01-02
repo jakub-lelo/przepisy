@@ -41,6 +41,7 @@ Search and filters arrive with story 004, which comes after 005 and 003. These c
 | Criterion | Story | Part that needs story 004 |
 |---|---|---|
 | AC-18 | 003 | Unchecks stay after typing in the search box and clicking a filter |
+| AC-30 | 002 | The same tag has the same colour in the tag filter |
 | AC-32 | 005 | "+ Add recipe" is hidden during a search or tag filter |
 | AC-38 | 005 | The edit form keeps its changes after a search or filter, and the edited recipe stays visible when it does not match |
 
