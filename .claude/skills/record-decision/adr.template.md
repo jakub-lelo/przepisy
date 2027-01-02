@@ -3,7 +3,6 @@
 Status: Proposed
 Date: <YYYY-MM-DD>
 Decided by: <names>
-Supersedes: <link or none>
 
 ## Context
 
